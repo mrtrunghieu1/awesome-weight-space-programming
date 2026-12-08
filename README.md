@@ -45,6 +45,7 @@ The list has 145 entries. Every entry was checked against a primary page (arXiv 
 
 | Work | Venue / type, date | Links |
 |---|---|---|
+| Gao, Chen, Zhang, Wang, Chen (MBZUAI, Cambridge), "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?" | arXiv 2612.04093, 2026-12-02 | [Paper](https://arxiv.org/abs/2612.04093) · [Code](https://github.com/HeartyHaven/Bench-DoReMi) |
 | Goworek, Hickey, Nanni, O'Reilly (The Alan Turing Institute), "Replicating and Extending Weight-Space Programming: Frontier LLMs Compile Programs into Weights and Read Input Layers" | arXiv 2611.21449, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.21449) |
 | Subham Kundu (TCG Crest), "Same Fix, Different Weights: Replicating Weight-Space Programming with Claude" | arXiv 2611.20953, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.20953) |
 | Matteo Fischetti, "Just sort it! A note on the LP behind rank-one anti-loop edits" | arXiv 2611.21432, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.21432) |
