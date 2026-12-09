@@ -2,7 +2,7 @@
 
 A curated list of work on **weight-space programming (WSP)**: language models that read, write or edit the weights of neural networks directly, without gradient descent, and of the earlier lines of work it builds on (programs compiled into weights, hypernetworks and text-to-weights models, LLM-written classical models, classifier weights from language, and gradient-free model editing).
 
-The list has 145 entries. Every entry was checked against a primary page (arXiv record or full text, publisher or proceedings page, project page, or repository README) in November 2026. Most WSP items are blog posts, repositories or preprints that are not peer-reviewed; the venue column says so.
+The list has 146 entries. Every entry was checked against a primary page (arXiv record or full text, publisher or proceedings page, project page, or repository README) in November 2026. Most WSP items are blog posts, repositories or preprints that are not peer-reviewed; the venue column says so.
 
 ## Contents
 
