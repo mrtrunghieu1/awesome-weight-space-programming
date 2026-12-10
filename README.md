@@ -2,8 +2,6 @@
 
 A curated list of research on **weight-space programming (WSP)**: language models that read, write or edit the weights of neural networks themselves, without gradient training of those networks.
 
-**99 entries · last updated 2026-12-10.** Newest first in each section.
-
 ## What is Weight-Space Programming?
 
 The term comes from [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) (Takehi, Teoh, Zhang and Khattab, MIT CSAIL, November 2026). It treats the weights of a network as a program: a language model reads them to understand what the network does, and writes or edits them to change it.

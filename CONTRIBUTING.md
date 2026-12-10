@@ -23,7 +23,7 @@ Not a fit: hypernetworks and other trained weight generators, model merging, LoR
 - Use the date of the first public version. For a published paper, put the venue, for example `NeurIPS 2026`.
 - Put `–` in the last column if there is no code or project page.
 
-You don't need to update the entry count at the top; the maintainer does that. Not sure whether something fits? Open the pull request anyway, or open an issue.
+Not sure whether something fits? Open the pull request anyway, or open an issue.
 
 ## License
 
