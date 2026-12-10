@@ -70,16 +70,16 @@ Open the primary source before you submit. Do not add entries from memory.
 Add one row to the table of the section that matches the main contribution of the work:
 
 ```markdown
-| [Official Title](https://arxiv.org/abs/XXXX.XXXXX)<br>First Author, Second Author, Last Author | arXiv preprint, 2026-11 | One factual sentence on the WSP contribution and the main result. `tag` | [Code](https://github.com/owner/repo) · [Project](https://example.org) |
+| [Official Title](https://arxiv.org/abs/XXXX.XXXXX)<br>First Author, Second Author, Last Author | arXiv preprint, 2026-11-27 | One factual sentence on the WSP contribution and the main result. `tag` | [Code](https://github.com/owner/repo) · [Project](https://example.org) |
 ```
 
 - **Title:** the official title, linked to the primary source. Use the arXiv abstract page (`/abs/`), not the PDF.
 - **Authors:** up to three names, then "et al.".
-- **Venue / type:** the peer-reviewed venue and year if the work is published. Otherwise use `arXiv preprint`, `Blog post`, `Project page` or `Repository`, with the year and month.
+- **Venue / type:** the peer-reviewed venue and year if the work is published. Otherwise use `arXiv preprint`, `Blog post`, `Project page` or `Repository`. Add the date of first public release as YYYY-MM-DD (the first arXiv version for a preprint), or YYYY-MM if the day is not known.
 - **Contribution:** say what was done and what was found, with numbers where possible. Do not write "explores" or "proposes a novel framework".
 - **Tags:** use the tags from the README legend for capabilities outside the section (`read`, `write`, `edit`, `self-edit`, `negative`, `non-LLM control`, and so on).
 - **Links:** only official code and project links that the source itself gives. Leave the cell with a dash if there are none.
-- **Order:** newest first in every section, except Foundational Works, which is oldest first.
+- **Order:** newest first by that date in every section, except Foundational Works, which is oldest first.
 - After you add or remove a row, update the entry count and the "last updated" date at the top of the README.
 
 ## Duplicates and new versions
