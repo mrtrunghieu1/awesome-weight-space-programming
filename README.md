@@ -2,7 +2,7 @@
 
 A curated list of work on **weight-space programming (WSP)**: language models that read, write or edit the weights of neural networks directly, without gradient descent, and of the earlier lines of work it builds on (programs compiled into weights, hypernetworks and text-to-weights models, LLM-written classical models, classifier weights from language, and gradient-free model editing).
 
-The list has 146 entries. Every entry was checked against a primary page (arXiv record or full text, publisher or proceedings page, project page, or repository README) in November 2026. Most WSP items are blog posts, repositories or preprints that are not peer-reviewed; the venue column says so.
+The list has 148 entries. Every entry was checked against a primary page (arXiv record or full text, publisher or proceedings page, project page, or repository README) before inclusion. Most WSP items are blog posts, repositories or preprints that are not peer-reviewed; the venue column says so.
 
 ## Contents
 
@@ -46,6 +46,8 @@ The list has 146 entries. Every entry was checked against a primary page (arXiv 
 | Work | Venue / type, date | Links |
 |---|---|---|
 | Gao, Chen, Zhang, Wang, Chen (MBZUAI, Cambridge), "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?" | arXiv 2612.04093, 2026-12-02 | [Paper](https://arxiv.org/abs/2612.04093) · [Code](https://github.com/HeartyHaven/Bench-DoReMi) |
+| Xinye Yang, Yuli Wang, Harrison Bai, "Can AI Agents Repair Patient World Models?" | arXiv 2612.13763, 2026-11-27 | [Paper](https://arxiv.org/abs/2612.13763) · [Code](https://github.com/Yangxinyee/patient-wm-agent-repair) |
+| Xinye Yang, Yuli Wang, Harrison Bai, "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?" | arXiv 2611.38097, 2026-11-26 | [Paper](https://arxiv.org/abs/2611.38097) · [Code](https://github.com/Yangxinyee/steering-out-of-the-loop) |
 | Goworek, Hickey, Nanni, O'Reilly (The Alan Turing Institute), "Replicating and Extending Weight-Space Programming: Frontier LLMs Compile Programs into Weights and Read Input Layers" | arXiv 2611.21449, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.21449) |
 | Subham Kundu (TCG Crest), "Same Fix, Different Weights: Replicating Weight-Space Programming with Claude" | arXiv 2611.20953, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.20953) |
 | Matteo Fischetti, "Just sort it! A note on the LP behind rank-one anti-loop edits" | arXiv 2611.21432, 2026-11-16 | [Paper](https://arxiv.org/abs/2611.21432) |
